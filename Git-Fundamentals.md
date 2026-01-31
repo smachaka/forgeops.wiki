@@ -172,6 +172,71 @@ Bitbucket is a Git hosting platform by Atlassian, designed for private repositor
 * Integration with Jira and Trello
 * Secure and collaborative environment for teams.
 
+**Download and Installation**
+Git is available for all major operating systems.
+| Operating System | Installation Method |
+|------------------|---------------------|
+| Windows | Download the official installer from https://git-scm.com/downloads/win and use the default installation settings. |
+| macOS | Install via Homebrew: `brew install git` or install Xcode Command Line Tools using `xcode-select --install`. |
+| Linux (Debian/Ubuntu) | Use the package manager: `sudo apt update && sudo apt install git -y`. |
+| Linux (Fedora/RHEL) | Use the package manager: `sudo dnf install git`. |
+
+Verify Installation:
+
+`git --version`
+
+<img width="425" height="89" alt="image" src="https://github.com/user-attachments/assets/c392b999-7baa-428a-b08b-9fd075c389f9" />
+
+
+After Proper installation,
+
+Action: Set your Name and Email
+# Set your full name
+`git config --global user.name "Your Name"`
+ 
+# Set your email address (use your GitHub email)
+`git config --global user.email "your.email@example.com"`
+
+Action: Set Default Branch Name
+
+Modern Git uses main as the default branch name (replacing the older master convention):
+
+`git config --global init.defaultBranch main`
+
+Action: Set Default Editor
+
+# Use your preferred editor (vim, nano, code, etc.)
+`git config --global core.editor "code --wait"`  # VS Code
+# or
+`git config --global core.editor "nano"`  # Nano
+
+Action: Verify your Configuration
+
+`git config --list`
+
+**Setting Up GitHub**
+
+Create Account: Go to github.com and sign up
+
+Set Up SSH (Recommended): This allows you to push/pull without entering passwords
+
+Generate SSH Key:
+`ssh-keygen -t ed25519 -C "your.email@example.com"`
+# Press Enter to accept default location
+# Enter a passphrase (or leave blank)
+
+**Add SSH Key to GitHub:**
+
+# Copy your public key
+`cat ~/.ssh/id_ed25519.pub`
+
+Go to GitHub → Settings → SSH and GPG keys → New SSH key → Paste the key
+
+**Test Connection:**
+
+`ssh -T git@github.com`
+# Should say: "Hi username! You've successfully authenticated"
+
 
 ## Github introduction and installation 
 GitHub is a web-based platform built around Git that enables version control, collaboration, and project management for software development teams.
