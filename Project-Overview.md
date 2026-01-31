@@ -14,8 +14,6 @@ The project intentionally includes:
 ---
 
 ## Scope of the Project
-
-### What ForgeOps Includes
 - Git fundamentals
 - Branching strategies
 - Pull Requests
