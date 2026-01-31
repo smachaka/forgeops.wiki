@@ -1,4 +1,4 @@
-## Git Introduction
+## Git Introduction and Git installation
 
 Git is a distributed version control system (VCS) used to track changes in source code during software development. It helps developers collaborate, manage different versions of code, and roll back to previous states if needed.
 
@@ -173,7 +173,7 @@ Bitbucket is a Git hosting platform by Atlassian, designed for private repositor
 * Secure and collaborative environment for teams.
 
 
-## Introduction to Github
+## Github introduction and installation 
 GitHub is a web-based platform built around Git that enables version control, collaboration, and project management for software development teams.
 
 * Git performs version control by tracking and managing code changes.
