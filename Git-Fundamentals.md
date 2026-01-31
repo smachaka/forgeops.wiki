@@ -142,7 +142,7 @@ Git workflows define how developers should use Git in a structured and efficient
 
 Git is a crucial tool for modern software development and DevOps. Mastering Git setting up repos, using branches, and managing code enables efficient collaboration and a streamlined, scalable workflow.
 
-## Download and Installation
+** Download and Installation**
 Git is available for all major operating systems.
 | Operating System | Installation Method |
 |------------------|---------------------|
