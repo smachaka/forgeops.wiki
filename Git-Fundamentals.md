@@ -161,7 +161,7 @@ GitLab is a complete DevOps platform offering Git repository hosting along with 
 * a. Public and private repositories
 * b. Built-in CI/CD pipelines for automation
 * c. Issue tracking and project management
-* 1. Option for self-hosting for full control and privacy.
+* d. Option for self-hosting for full control and privacy.
 
 **3. Bitbucket:**
 
