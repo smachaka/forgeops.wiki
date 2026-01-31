@@ -142,37 +142,7 @@ Git workflows define how developers should use Git in a structured and efficient
 
 Git is a crucial tool for modern software development and DevOps. Mastering Git setting up repos, using branches, and managing code enables efficient collaboration and a streamlined, scalable workflow.
 
-**Git Hosting**
-Git Hosting stores your Git repositories on a remote server, enabling collaboration, backup, pull requests, CI/CD, and even website hosting, while Git manages changes locally.
-
-**1. GitHub**
-
-GitHub is a cloud-based Git hosting platform owned by Microsoft, popular for open-source projects and beginner developers. It provides a complete environment for version control, collaboration, and deployment.
-
-Unlimited public and private repositories
-Pull requests and code reviews for team collaboration
-GitHub Pages for hosting static websites
-Automation and CI/CD with GitHub Actions
-
-**2. GitLab:**
-
-GitLab is a complete DevOps platform offering Git repository hosting along with built-in CI/CD, issue tracking, and project management tools. It is ideal for teams and enterprises looking to automate workflows and manage code efficiently.
-
-* a. Public and private repositories
-* b. Built-in CI/CD pipelines for automation
-* c. Issue tracking and project management
-* d. Option for self-hosting for full control and privacy.
-
-**3. Bitbucket:**
-
-Bitbucket is a Git hosting platform by Atlassian, designed for private repositories and team collaboration. It is ideal for small teams or companies seeking a secure environment with tight integration to project management tools.
-
-* Private and public repositories
-* Bitbucket Pipelines for CI/CD automation
-* Integration with Jira and Trello
-* Secure and collaborative environment for teams.
-
-**Download and Installation**
+## Download and Installation
 Git is available for all major operating systems.
 | Operating System | Installation Method |
 |------------------|---------------------|
@@ -181,7 +151,7 @@ Git is available for all major operating systems.
 | Linux (Debian/Ubuntu) | Use the package manager: `sudo apt update && sudo apt install git -y`. |
 | Linux (Fedora/RHEL) | Use the package manager: `sudo dnf install git`. |
 
-Verify Installation:
+**Verify Installation:**
 
 `git --version`
 
@@ -190,27 +160,26 @@ Verify Installation:
 
 After Proper installation,
 
-Action: Set your Name and Email
-# Set your full name
+** Set your full name**
 `git config --global user.name "Your Name"`
  
-# Set your email address (use your GitHub email)
+** Set your email address (use your GitHub email)**
 `git config --global user.email "your.email@example.com"`
 
-Action: Set Default Branch Name
+**Set Default Branch Name**
 
 Modern Git uses main as the default branch name (replacing the older master convention):
 
 `git config --global init.defaultBranch main`
 
-Action: Set Default Editor
+**Set Default Editor**
 
-# Use your preferred editor (vim, nano, code, etc.)
+**Use your preferred editor** (vim, nano, code, etc.)
 `git config --global core.editor "code --wait"`  # VS Code
-# or
+ or
 `git config --global core.editor "nano"`  # Nano
 
-Action: Verify your Configuration
+ **Verify your Configuration**
 
 `git config --list`
 
@@ -218,19 +187,18 @@ Action: Verify your Configuration
 
 Create Account: Go to github.com and sign up
 
-Set Up SSH (Recommended): This allows you to push/pull without entering passwords
-
+**Set Up SSH (Recommended): This allows you to push/pull without entering passwords**
 Generate SSH Key:
 `ssh-keygen -t ed25519 -C "your.email@example.com"`
-# Press Enter to accept default location
-# Enter a passphrase (or leave blank)
+#Press Enter to accept default location
+#Enter a passphrase (or leave blank)
 
 **Add SSH Key to GitHub:**
 
-# Copy your public key
+#Copy your public key
 `cat ~/.ssh/id_ed25519.pub`
 
-Go to GitHub → Settings → SSH and GPG keys → New SSH key → Paste the key
+**Go to GitHub → Settings → SSH and GPG keys → New SSH key → Paste the key**
 
 **Test Connection:**
 
