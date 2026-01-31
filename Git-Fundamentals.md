@@ -203,7 +203,7 @@ Generate SSH Key:
 **Test Connection:**
 
 `ssh -T git@github.com`
-# Should say: "Hi username! You've successfully authenticated"
+Should say: "Hi username! You've successfully authenticated"
 
 
 ## Github introduction and installation 
