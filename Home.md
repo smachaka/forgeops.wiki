@@ -31,11 +31,11 @@ All concepts are explained using ForgeOps as the practical example.
 
 ## Wiki Contents
 
-- [Project Overview]
-- [Git Fundamentals]
-- [Branching and Merging]
-- [Pull Requests and Code Review]
-- [Git History and Recovery]
+- [Project Overview](Project-Overview)
+- [Git Fundamentals](Git-Fundamentals)
+- [Branching and Merging](Branching-and-Merging)
+- [Pull Requests and Code Review](Pull-Requests-and-Code-Review)
+- [Git History and Recovery](Git-History-and-Recovery)
 - [GitHub Concepts](GitHub-Concepts)
-- [CI with GitHub Actions]
-- [Key Learnings]
+- [CI with GitHub Actions](CI-with-GitHub-Actions)
+- [Key Learnings](Key-Learnings)
