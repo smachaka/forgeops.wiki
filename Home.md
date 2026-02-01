@@ -34,4 +34,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [Project Overview](Project-Overview)
 - [Git Fundamentals](Git-Fundamentals)
 - [01-git-repository-initialization](01-git-repository-initialization)
+- [02-commit-identity-author-configuration](02-commit-identity-author-configuration)
 
