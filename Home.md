@@ -43,4 +43,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [08-pull-requests-and-code-review-workflow](08-pull-requests-and-code-review-workflow)
 - [09-merge-strategies-and-clean-history-management](09-merge-strategies-and-clean-history-management)
 - [10-merge-conflicts-and-conflict-resolution](10-merge-conflicts-and-conflict-resolution)
+- [11-rebasing-and-history-rewriting](11-rebasing-and-history-rewriting)
 
