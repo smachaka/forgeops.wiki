@@ -33,9 +33,5 @@ All concepts are explained using ForgeOps as the practical example.
 
 - [Project Overview](Project-Overview)
 - [Git Fundamentals](Git-Fundamentals)
-- [Branching and Merging](Branching-and-Merging)
-- [Pull Requests and Code Review](Pull-Requests-and-Code-Review)
-- [Git History and Recovery](Git-History-and-Recovery)
-- [GitHub Concepts](GitHub-Concepts)
-- [CI with GitHub Actions](CI-with-GitHub-Actions)
-- [Key Learnings](Key-Learnings)
+- [01-git-repository-initialization](01-git-repository-initialization)
+
