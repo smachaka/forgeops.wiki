@@ -31,8 +31,8 @@ Incorrect or missing identity configuration leads to unreliable audit trails.
 
 ## Commands Used
 ```bash
-`git config --global user.name "Sachin M Machakanura"`
-`git config --global user.email "sachin@example.com"`
+git config --global user.name "Sachin M Machakanura"
+git config --global user.email "sachin@example.com"
 ```
 
 
@@ -44,7 +44,7 @@ Incorrect or missing identity configuration leads to unreliable audit trails.
 
 **Verification**
 ```bash
-`git config --list`
+git config --list
 ```
 
 
