@@ -43,19 +43,19 @@ A commit records a snapshot of the project state, including:
 
 ## Commands Used
 ```bash
-`git status`
-`git add <file>`
-`git commit -m "<message>"`
+git status
+git add <file>
+git commit -m "<message>"
 ```
 
 
 **ForgeOps Implementation**
 ```bash
-`git status`
-`touch README.md`
-`git status`
-`git add README.md`
-`git commit -m "docs: add initial README"`
+git status
+touch README.md
+git status
+git add README.md
+git commit -m "docs: add initial README"
 ```
 
 **Result**
