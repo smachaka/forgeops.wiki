@@ -30,15 +30,16 @@ Git stores project history using a snapshot-based model, allowing efficient bran
 ## Command Used
 
 ```bash
-`git init`
+git init
 ```
 
 
 ## ForgeOps Implementation
-`mkdir forgeops`
-`cd forgeops`
-`git init`
-
+```bash 
+mkdir forgeops
+cd forgeops
+git init
+```
 **Result**
 
 * Git metadata initialized at project root
