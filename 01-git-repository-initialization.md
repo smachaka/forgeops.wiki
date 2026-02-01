@@ -30,7 +30,7 @@ Git stores project history using a snapshot-based model, allowing efficient bran
 ## Command Used
 
 ```bash
-git init
+`git init`
 
 
 ## ForgeOps Implementation
