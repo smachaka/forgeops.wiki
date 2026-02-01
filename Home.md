@@ -6,9 +6,10 @@ Instead of isolated examples, ForgeOps demonstrates Git concepts
 through actual development activities such as branching, pull requests,
 merging, history management, and CI integration.
 
+
 ---
 
-## Purpose of This Wiki
+## Purpose
 
 This wiki serves as a learning guide that explains:
 
@@ -21,6 +22,7 @@ This wiki serves as a learning guide that explains:
 
 All concepts are explained using ForgeOps as the practical example.
 
+**Note: Feature branches are intentionally not deleted after merging into main to preserve branch history for learning, auditing, and reference purposes.**
 ---
 
 ## Author
