@@ -49,4 +49,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [14-tagging-releases-and-versioning](14-tagging-releases-and-versioning)
 - [15-ci-integration-and-automated-validation](15-ci-integration-and-automated-validation)
 - [16-ci-failure-analysis-and-recovery](16-ci-failure-analysis-and-recovery)
+- [17-end-to-end-git-and-github-workflow-summary](17-end-to-end-git-and-github-workflow-summary)
 
