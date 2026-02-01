@@ -30,17 +30,17 @@ Git history forms a graph rather than a linear timeline due to branching and mer
 
 ## Commands Used
 ```bash
-`git log`
-`git log --oneline`
-`git show <commit>`
+git log
+git log --oneline
+git show <commit>
 ```
 
 
 **ForgeOps Implementation**
 ```bash
-`git log`
-`git log --oneline`
-`git show HEAD`
+git log
+git log --oneline
+git show HEAD
 ```
 
 **Result**
