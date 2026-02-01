@@ -45,4 +45,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [10-merge-conflicts-and-conflict-resolution](10-merge-conflicts-and-conflict-resolution)
 - [11-rebasing-and-history-rewriting](11-rebasing-and-history-rewriting)
 - [12-backup-and-recovery-with-git-reflog](12-backup-and-recovery-with-git-reflog)
+- [13-hotfix-workflow-and-cherry-pick](13-hotfix-workflow-and-cherry-pick)
 
