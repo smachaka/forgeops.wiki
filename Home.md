@@ -35,4 +35,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [Git Fundamentals](Git-Fundamentals)
 - [01-git-repository-initialization](01-git-repository-initialization)
 - [02-commit-identity-author-configuration](02-commit-identity-author-configuration)
+- [03-working-directory-staging-and-commit-model](03-working-directory-staging-and-commit-model)
 
