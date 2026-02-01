@@ -41,4 +41,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [06-remote-repositories-and-github-integration](06-remote-repositories-and-github-integration)
 - [07-pushing-feature-branches-and-branch-visibility](07-pushing-feature-branches-and-branch-visibility)
 - [08-pull-requests-and-code-review-workflow](08-pull-requests-and-code-review-workflow)
+- [09-merge-strategies-and-clean-history-management](09-merge-strategies-and-clean-history-management)
 
