@@ -37,4 +37,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [02-commit-identity-author-configuration](02-commit-identity-author-configuration)
 - [03-working-directory-staging-and-commit-model](03-working-directory-staging-and-commit-model)
 - [04-commit-history-and-inspection](04-commit-history-and-inspection)
+- [05-branching-and-feature-isolation](05-branching-and-feature-isolation)
 
