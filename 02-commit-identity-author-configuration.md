@@ -31,6 +31,45 @@ Incorrect or missing identity configuration leads to unreliable audit trails.
 
 ## Commands Used
 
-```bash
-git config --global user.name "Sachin M Machakanura"
-git config --global user.email "sachin@example.com"
+`git config --global user.name "Sachin M Machakanura"`
+`git config --global user.email "sachin@example.com"`
+
+
+**ForgeOps Implementation**
+
+* The ForgeOps project configures author identity globally to ensure consistent attribution across all repositories.
+
+* These settings are applied before creating the first commit to avoid rewriting history later.
+
+**Verification**
+`git config --list`
+
+
+This command displays the active Git configuration, including author identity.
+
+**Result**
+
+* All future commits contain valid author metadata
+
+* Commit history is traceable to a known contributor
+
+* Repository is ready for compliant change tracking
+
+
+
+**Proper commit attribution enables:**
+
+* Clear ownership of changes
+
+* Faster debugging and root-cause analysis
+
+* Accountability in collaborative environments
+
+* Compliance with enterprise auditing requirements
+
+* Configuring identity early prevents corrective actions such as history rewriting.
+
+
+
+
+
