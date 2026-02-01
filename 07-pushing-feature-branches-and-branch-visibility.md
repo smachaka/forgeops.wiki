@@ -31,7 +31,8 @@ Tracking relationships link local branches to their remote counterparts.
 ```bash
 git push origin <branch-name>
 git push -u origin <branch-name>
-git branch -a ```
+git branch -a 
+```
 
 **Result**
 
