@@ -45,7 +45,7 @@ git merge --abort
 ```
 **Conflict Resolution Workflow**
 
-* Identify conflicted files using git status
+* Identify conflicted files using `git status`
 
 * Open each conflicted file
 
