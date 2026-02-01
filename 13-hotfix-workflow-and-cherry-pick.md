@@ -58,10 +58,10 @@ git cherry-pick --abort
 
 **Cherry-pick enables:**
 
-**Minimal-risk hotfix delivery**
+*Minimal-risk hotfix delivery
 
-**Precise change control**
+*Precise change control
 
-**Isolation of urgent fixes**
+*Isolation of urgent fixes
 
-**Faster recovery from production issues**
+*Faster recovery from production issues
