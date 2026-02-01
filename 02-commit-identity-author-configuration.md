@@ -30,9 +30,10 @@ Incorrect or missing identity configuration leads to unreliable audit trails.
 ---
 
 ## Commands Used
-
+```bash
 `git config --global user.name "Sachin M Machakanura"`
 `git config --global user.email "sachin@example.com"`
+```
 
 
 **ForgeOps Implementation**
@@ -42,7 +43,9 @@ Incorrect or missing identity configuration leads to unreliable audit trails.
 * These settings are applied before creating the first commit to avoid rewriting history later.
 
 **Verification**
+```bash
 `git config --list`
+```
 
 
 This command displays the active Git configuration, including author identity.
