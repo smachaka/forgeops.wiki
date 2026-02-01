@@ -47,4 +47,5 @@ All concepts are explained using ForgeOps as the practical example.
 - [12-backup-and-recovery-with-git-reflog](12-backup-and-recovery-with-git-reflog)
 - [13-hotfix-workflow-and-cherry-pick](13-hotfix-workflow-and-cherry-pick)
 - [14-tagging-releases-and-versioning](14-tagging-releases-and-versioning)
+- [15-ci-integration-and-automated-validation](15-ci-integration-and-automated-validation)
 
