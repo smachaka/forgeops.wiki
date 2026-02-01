@@ -32,16 +32,16 @@ Branching enables:
 
 ## Commands Used
 ```bash
-``git branch``
-``git switch -c <branch-name>``
-``git switch <branch-name>``
+git branch
+git switch -c <branch-name>
+git switch <branch-name>
 ```
 
 
 **ForgeOps Implementation**
 ```bash
-``git branch``
-``git switch -c feature/initial-setup``
+git branch
+git switch -c feature/initial-setup
 ```
 
 **Result**
